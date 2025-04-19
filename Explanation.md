@@ -1,49 +1,51 @@
-📘 Mini Blockchain Simulator – Wiki Home
+# 📘 Mini Blockchain Simulator – Wiki Home
 Welcome to the Mini Blockchain Simulator wiki! This simulator is a fun and educational Python project that demonstrates how a basic blockchain works — including wallets, transactions, cryptographic signatures, and block creation.
 
-📚 Table of Contents
-[🧠 Super Simple Blockchain Explanation](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-super-simple-blockchain-explanation)
-
-[🧩 Key Concepts and Terminology](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-key-concepts-and-terminology)
-
-[📦 How the Simulator Works](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-how-the-simulator-works)
-
-[📜 Full Code Breakdown](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-full-code-breakdown)
-
-[🧱 Block Class](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-block-class)
-
-[🌱 Genesis Block](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-genesis-block)
-
-[💸 Wallets and Signatures](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-wallets-and-signatures)
-
-[✅ Transaction Signing and Verification](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-transaction-signing-and-verification)
-
-[🚀 Creating and Handling Transactions](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-creating-and-handling-transactions)
-
-[⛏️ Mining / Block Producer](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#%EF%B8%8F-mining--block-producer)
-
-[🤖 Random Transaction Generator](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-random-transaction-generator)
-
-[🎬 Main Execution Logic](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-main-execution-logic)
-
-[✅ Summary Table](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-summary-table)
 
 
+## 📚 Table of Contents
+* [🧠 Super Simple Blockchain Explanation](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-super-simple-blockchain-explanation)
 
-🧠 Super Simple Blockchain Explanation
-This is a beginner-friendly simulator of a blockchain. Here's what it does:
+* [🧩 Key Concepts and Terminology](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-key-concepts-and-terminology)
 
-Creates digital wallets with cryptographic keys.
+* [📦 How the Simulator Works](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-how-the-simulator-works)
 
-Sends signed transactions between wallets.
+* [📜 Full Code Breakdown](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-full-code-breakdown)
 
-Stores transactions temporarily in a "mempool."
+* [🧱 Block Class](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-block-class)
 
-Every 10 seconds, groups transactions into a block.
+* [🌱 Genesis Block](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-genesis-block)
 
-Links blocks together using hashes to form a secure chain.
+* [💸 Wallets and Signatures](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-wallets-and-signatures)
 
-Saves the entire blockchain into a JSON file.
+* [✅ Transaction Signing and Verification](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-transaction-signing-and-verification)
+
+* [🚀 Creating and Handling Transactions](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-creating-and-handling-transactions)
+
+* [⛏️ Mining / Block Producer](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#%EF%B8%8F-mining--block-producer)
+
+* [🤖 Random Transaction Generator](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-random-transaction-generator)
+
+* [🎬 Main Execution Logic](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-main-execution-logic)
+
+* [✅ Summary Table](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-summary-table)
+
+
+
+## 🧠 Super Simple Blockchain Explanation
+`This is a beginner-friendly simulator of a blockchain. Here's what it does:`
+
+`Creates digital wallets with cryptographic keys.`
+
+`Sends signed transactions between wallets.`
+
+`Stores transactions temporarily in a "mempool."`
+
+`Every 10 seconds, groups transactions into a block.`
+
+`Links blocks together using hashes to form a secure chain.`
+
+`Saves the entire blockchain into a JSON file.`
 
 
 <h2 data-start="1808" data-end="1842" class="">🧩 Key Concepts and Terminology</h2>
