@@ -28,7 +28,6 @@ Welcome to the Mini Blockchain Simulator wiki! This simulator is a fun and educa
 
 * [🎬 Main Execution Logic](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-main-execution-logic)
 
-* [✅ Summary Table](https://github.com/lil-chips/Mini-Blockchain-Simulator/wiki/_new#-summary-table)
 
 
 
@@ -178,16 +177,5 @@ Welcome to the Mini Blockchain Simulator wiki! This simulator is a fun and educa
 **Keeps running until manually stopped.**
 
 
-## ✅ Summary Table
-
-**Feature | What it Does**
-**-- | --**
-**🧱 Blocks | Stores grouped transactions, links to previous block**
-**🔐 Wallets | Cryptographic key pairs for users**
-**✍️ Signatures | Secures transactions**
-**💸 Transactions | Simulated value transfers**
-**⛏️ Mining | Groups transactions into new blocks**
-**🗃️ Blockchain | Stores blocks and transactions**
-**💾 Save to File | Saves blockchain to blockchain.json**
 
 
